@@ -46,7 +46,7 @@ At Chen's request, Codex implemented a sequential experiment runner and analysis
 
 ## Experiment planning and preparation of guidance for the group (23 November 2026 - Jason, ChatGPT Assistance)
 
-I asked ChatGPT to organise the supplied property and experiment ideas into manageable investigation tasks for the member conducting experiments, with comparable configurations and reproducible evidence. Also it should propose other experiment ideas based on the final model .xml.
+I asked ChatGPT to organise the supplied property and experiment ideas into manageable investigation tasks for the member conducting experiments, with comparable configurations and reproducible evidence. Also it should propose other experiment ideas based on the final model .xml. Afterwards there were proofread and changed by me. 
 
 Prompt:
 
@@ -59,6 +59,13 @@ I asked AI to investigate the possible causes of the observed increase in verifi
 Prompt:
 
 >The verification of properties of the model which includes the new heartbeat extension takes extremly long and explores numerous states. Based on the current architecture, give me some insights what could be the reason for that. My theory is, that the new heartbeat extension creates a lot of new states and transition options based on recurrent network messages.
+
+## Model documentation and preparation for team collaboration (23 November 2026 - Jason, ChatGPT)
+Review of the different model version implemented and creation of markdown files which explain the different model version, what was added, how the components work together and why certain changes where introduced. The intention is to make the existing model versions and architectural development understandable to teammates, particularly those preparing requirements, experiments and the report, without requiring them to reconstruct every change directly from the XML files.
+
+Prompt:
+
+> Review the different UPPAAL model versions in the models folder and create Markdown explanations under docs/model_descriptions. The explanations should help other team members understand the development and provide useful material for the report. For each version, explain: Its purpose and the changes compared with the preceding version. The main components and their responsibilities. How the workflow, communication and important timing mechanisms work. Why the extension or architectural change was introduced. Cover the base model, mission protocol, heartbeat protocol, network integration attempts and the final version.
 
 ## PacketNetwork diagram layout (23 November 2026 - Jason, Codex assistance)
 

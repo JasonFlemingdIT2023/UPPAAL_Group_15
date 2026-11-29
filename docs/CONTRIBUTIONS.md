@@ -1,3 +1,5 @@
+Contributions md is outdated, because not every member stated hsi?hers contributions here consistently. Contributions are visible in final report. 
+
 MODELUPDATES
 
 26.11.2026 - Chen (Codex-assisted E06 completion proof; human review pending)
