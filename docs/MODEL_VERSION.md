@@ -15,4 +15,5 @@ Current main candidate: [08_final_version.xml](../models/08_final_version.xml). 
 | [06B_simple_integration.xml](../models/06B_simple_integration.xml) | simplified direct packet network; continuous heartbeat | [Integration history](model_descriptions/05_06_network_integration.md) | Jason and faissal |
 | [07_heartbeat_drop_after_done.xml](../models/07_heartbeat_drop_after_done.xml) | finite-preparation heartbeat experiment | [Ablation notes](model_descriptions/07_heartbeat_experiments_and_ablation.md) | Jason |
 | [08_final_version.xml](../models/08_final_version.xml) | Main candidate: mission + command + packet network; heartbeat inactive; ACK fix | [Final description](model_descriptions/08_final_mission_command.md) | Jason |
+| [09_ack_priority.xml](../models/09_ack_priority.xml) | Experiment extension | Derived from experiment results | Chen |
 | [STANDALONE_network_model.xml](../models/STANDALONE_network_model.xml) | independent network component and finite test harness | [Original description](model_descriptions/STANDALONE_network_model.md), [interface](model_descriptions/STANDALONE_network_interface.md) | Faissal |
